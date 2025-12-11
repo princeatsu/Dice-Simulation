@@ -1,0 +1,5 @@
+rolls = sample(1:6, 200, replace=TRUE)
+table(rolls)
+barplot(table(rools))
+hist(rolls, breaks = seq(0.5, 6.5, by=1), main = "Histogram")
+mean(rolls)
